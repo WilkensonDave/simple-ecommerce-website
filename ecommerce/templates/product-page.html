@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{% static 'styles.css' %}">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" 
+    rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+    crossorigin="anonymous">
+    <title>Document</title>
+</head>
+<body>
+    <section>
+        <div class="container-fluid p-5 bg-primary text-white text-center" style="overflow:hidden">
+            <h2>Product page details</h2>
+        </div>
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col">
+                    <div class="card p-3" style="max-width:25rem;">
+                        <img src="{{product.image.url}}" alt="{{product.slug}}" class=" card-img-top mx-auto d-block img-fluid ">
+                        <div class="card-body ">
+                            <h2 class="card-title fs-3">{{product.title}}</h2>
+                            <p class="card-text">{{product.subtitle}}</p>
+                            <p>Price ${{product.price}}</p>
+                            <p class="btn btn-primary card-text">
+                                <a href="{% url 'homePage' %}"
+                                class="text-decoration-none text-center text-white">All products</a>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+</body>
+</html>
